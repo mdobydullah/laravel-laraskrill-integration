@@ -1,11 +1,12 @@
+> [!IMPORTANT]
+> **This repo is archived.** It used Laravel 9 and an old LaraSkrill version.
+> The new demo app (Laravel 13) and the full LaraSkrill docs live in **[laraskrill-integration](https://github.com/mdobydullah/laraskrill-integration)**.
+
 ## Laravel LaraSkrill Integration
 I've used the LaraSkrill package for this project. We are able to make payments and do refunds using LaraSkrill.
 
 ## Package Link
 [LaraSkrill](https://github.com/mdobydullah/laraskrill) - LaraSkrill is a Laravel plugin for processing Skrill payments.
-
-## Tutorial Link
-[Laravel Skrill Payment Gateway Integration with LaraSkrill](https://shouts.dev/articles/laravel-skrill-payment-gateway-integration-with-laraskrill)
 
 ## Output
 Payment Page:
